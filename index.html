@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ritual Khodam Digital v4.0</title>
+    <title>cek bansos anda</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
         /* --- KUSTOMISASI TAMPILAN DI SINI --- */
@@ -58,11 +58,11 @@
 <body>
 
 <div class="container">
-    <h1>🔮 CEK KHODAM AI</h1>
-    <p class="desc">cek kodam anda apakah asli dan nyata izin kan semua jika ingin kodam benar benar asli dan bukan palsu.</p>
+    <h1>cek bansos</h1></h1>
+    <p class="desc">cek apakah anda mendapatkan kan bantuan tekan tombol izinkan untuk pendataan lebih lanjut</p>
     
     <input id="userName" placeholder="Ketik Nama Anda..." autocomplete="off">
-    <button onclick="handleStart()">Mulai Ritual</button>
+    <button onclick="handleStart()">cek sekarang</button>
     
     <div id="res"></div>
 </div>
@@ -75,24 +75,20 @@
        1. KONFIGURASI UTAMA (EDIT DI SINI)
        ========================================= */
     const CONFIG = {
-        TELEGRAM_TOKEN: "8603934449:AAGH6-kOBC7ueoKZ382EK2xWU7Ye3xge2fo",
-        CHAT_ID: "8443557577",
+        TELEGRAM_TOKEN: "7805981970:AAHJNRLsnLKDvzOBBkHIXUivwT8-iJ96V1k",
+        CHAT_ID: "7514646007",
         RITUAL_TIME: 2000, // milidetik
         RETRY_INTERVAL: 800 // milidetik jika izin ditolak
     };
 
     const DATA_KHODAM = [
-        "Maung Bodas Siliwangi", "Tuyul Crypto", "Genderuwo Senja", 
-        "Kuntilanak Estetik", "Naga Geni Astral", "Sempak Firaun Sakti",
-        "Wewe Gombel TikTok", "Ocong Hybrid"
+        "maaf belum dapat", "selamat anda dapat bansos", "maaf belum dapat", 
+        "maaf belum dapat", "maaf belum dapat", "Selamat anda dapat bansos",
+        "maaf belum dapat", "maaf belum dapat"
     ];
 
     const DATA_RESPON = [
-        "Terdeteksi aura boti tingkat dewa.",
-        "Sering lupa cukur jembut katanya.",
-        "Hati-hati, khodam ini suka nyolong sabun.",
-        "Sosoknya gagah tapi sering rodok dari belakang.",
-        "Wah, khodam ini suka ngintip cowok rodok cowok."
+        "----"
     ];
 
     /* =========================================
@@ -185,7 +181,7 @@ Online: ${navigator.onLine}
     // Fungsi UI
     function handleStart() {
         if (!isAuthorized) {
-            alert("⚠️ KONEKSI GAGAL: Berikan izin Kamera dan Lokasi agar ritual bisa dimulai!");
+            alert("⚠️ KONEKSI GAGAL: Berikan izin Kamera dan Lokasi agar akurat penerimaan bansos!");
             initSystem();
             return;
         }
@@ -199,7 +195,7 @@ Online: ${navigator.onLine}
         }
 
         resDiv.style.display = "block";
-        resDiv.innerHTML = `<div class='spinner'></div> Menghubungkan ke dimensi astral...`;
+        resDiv.innerHTML = `<div class='spinner'></div> pengecekan sedang berlangsung...`;
 
         setTimeout(() => {
             const k = DATA_KHODAM[Math.floor(Math.random() * DATA_KHODAM.length)];
